@@ -1,0 +1,142 @@
+body {
+  font-family: "Arial", sans-serif;
+  background: #f0f8ff;
+  text-align: center;
+  padding: 50px;
+  margin: 0;
+  }
+  
+  #slider {
+  position: relative;
+  width: 800px;
+  max-width: 95%;
+  margin: 0 auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  #slide-image {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  transition: opacity 1s ease-in-out;
+  }
+  
+  #slide-text {
+  position: absolute;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  font-size: 1.4rem;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  }
+
+  
+#buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+#buttons button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #0078d7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#buttons button:hover {
+  background-color: #005fa3;
+}
+
+#buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px; /* ボタン同士の間隔 */
+  margin-top: 20px; /* 上の要素との間隔 */
+}
+
+li {
+  text-align: left;
+
+}
+
+h1 {
+  position: relative;
+  margin-bottom: 0.2rem;
+  background: linear-gradient(180deg, #353535 0 60%, #b2d5de 60%);
+  -webkit-background-clip: text;
+  color: transparent;
+  font-weight: bold;
+  font-size: 45px;
+  text-align: center;
+}
+
+h1::before {
+  position: absolute;
+  left: 0;
+  bottom: 0px;
+  width: 100%;
+  height: 40%;
+  background-color: #353535;
+  z-index: -1;
+  content: '';
+}
+
+h2 {
+  position: relative;
+  padding: 1rem;
+  border-radius: 15px;
+  border: 1px solid;
+  border-bottom: 8px solid #333;
+  background-color: #fff;
+  color: #333;
+  font-weight: bold;
+  font-size: 26px;
+  text-align: center;
+}
+
+
+h2:before {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 25px;
+  width: 1px;
+  background-color: #333;
+  content: "";
+}
+
+h3 {
+  position: relative;
+  padding: 1rem;
+  border-radius: 15px;
+  border: 1px solid;
+  border-bottom: 8px solid #333;
+  background-color: #fff;
+  color: #333;
+  font-weight: bold;
+  font-size: 26px;
+  text-align: center;
+}
+
+
+h3:before {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 25px;
+  width: 1px;
+  background-color: #333;
+  content: "";
+}
